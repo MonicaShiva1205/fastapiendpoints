@@ -1,0 +1,2 @@
+# fastapiendpoints
+endpoints for fastapiproject
